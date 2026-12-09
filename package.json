@@ -8,15 +8,19 @@
     "build": "astro build",
     "preview": "astro preview",
     "astro": "astro",
-    "test": "tsx scripts/validate.ts"
+    "test": "tsx scripts/validate.ts",
+    "fetch-screenshot": "tsx scripts/fetch-screenshot.ts"
   },
   "dependencies": {
     "@astrojs/tailwind": "^5.1.0",
+    "@google/genai": "^1.0.0",
     "astro": "^5.1.1",
+    "axios": "^1.13.4",
     "simple-icons": "^16.6.1",
     "tailwindcss": "^3.4.1"
   },
   "devDependencies": {
+    "@types/node": "^20.0.0",
     "tsx": "^4.7.0"
   }
 }
