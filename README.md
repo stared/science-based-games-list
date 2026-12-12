@@ -193,6 +193,13 @@ A mini table of contents: [Physics](#physics), [Chemistry](#chemistry), [Biology
 * web (free of charge)
 * A physical and commercial version is [available on Kickstarter](https://www.kickstarter.com/projects/upperstory/spintronics-build-mechanical-circuits)
 
+#### Space Simulator Online
+
+* [spacesimulator.online](https://spacesimulator.online/)
+* astronomy, orbital mechanics, exoplanet detection
+* 3D space sandbox: run time on real NASA/JPL orbits, and find transiting exoplanets yourself in real NASA TESS light curves
+* web
+
 ### Chemistry
 
 #### Covalence
