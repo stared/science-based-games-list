@@ -340,6 +340,21 @@ A mini table of contents: [Physics](#physics), [Chemistry](#chemistry), [Biology
 * Learn about carbohydrates, lipids, proteins, nucleic acids, and their building blocks.
 * web-based (free of charge)
 
+#### Cowolution
+* [cowolution.games](https://cowolution.games)
+* genetics, breeding
+* you are running a cow farm, trying to breed the best cow while figuring out what traits different genes are responsible for
+* Learn about Mendelian/Additive traits, mutation, recombination, genomic association analysis 
+* web-based (free of charge)
+
+#### Tsunamity
+* [tsunamity.games](https://tsunamity.games)
+* immunity
+* tower defense
+* Learn about different immune cell types and their functions 
+* web-based (free of charge)
+  
+
 ### Computer science
 
 #### Digital Logic Design (The Game)
