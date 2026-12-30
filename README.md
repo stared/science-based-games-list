@@ -193,6 +193,14 @@ A mini table of contents: [Physics](#physics), [Chemistry](#chemistry), [Biology
 * web (free of charge)
 * A physical and commercial version is [available on Kickstarter](https://www.kickstarter.com/projects/upperstory/spintronics-build-mechanical-circuits)
 
+#### Eat the Earth (Three Bites to the Core)
+
+* [seetheatlas.com/eat-the-earth](https://seetheatlas.com/eat-the-earth/)
+* Earth science, planetary interior structure (crust, mantle, liquid outer core, and solid inner core across 0–6,371 km)
+* 3D depth-estimation and cross-section sculpting game
+* web (free of charge)
+* part of [See The Atlas](https://seetheatlas.com/) interactive 3D science simulations
+
 ### Chemistry
 
 #### Covalence
